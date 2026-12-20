@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Domande e idee da discutere
+    url: https://github.com/5-5-5-Fantacalcio/feedback/discussions
+    about: Per domande sull'assistente, idee ancora da definire o due chiacchiere sulla lega.
+  - name: Vulnerabilità di sicurezza
+    url: https://github.com/5-5-5-Fantacalcio/feedback/security/advisories/new
+    about: Segnalale in privato, mai in una issue pubblica.
+  - name: Sito 555.futbol
+    url: https://555.futbol
+    about: Cos'è 5-5-5 e come si entra nella lega.

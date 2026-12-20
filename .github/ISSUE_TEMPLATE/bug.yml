@@ -1,0 +1,62 @@
+name: Segnalazione di bug
+description: Qualcosa non funziona come dovrebbe.
+title: "[Bug] "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Grazie per la segnalazione. Prima di inviarla: niente chiavi, token, password o dati personali, e nessun dato reale della lega negli esempi. Se serve un esempio, usa i [dati demo](https://github.com/5-5-5-Fantacalcio/555-demo-data).
+  - type: dropdown
+    id: dove
+    attributes:
+      label: Dove
+      options:
+        - Chat di 5-5-5
+        - Area amministratore
+        - App installata sul telefono
+        - Sito 555.futbol
+        - 555-design
+        - 555-demo-data
+        - Altro
+    validations:
+      required: true
+  - type: textarea
+    id: descrizione
+    attributes:
+      label: Cosa succede
+      description: Cosa non funziona, in breve.
+    validations:
+      required: true
+  - type: textarea
+    id: passi
+    attributes:
+      label: Come riprodurlo
+      placeholder: |
+        1. Apri '...'
+        2. Chiedi a Oronzo '...'
+        3. Vedi '...'
+    validations:
+      required: true
+  - type: textarea
+    id: atteso
+    attributes:
+      label: Cosa ti aspettavi
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Errore, screenshot o "Come ho risposto"
+      description: L'errore, uno screenshot o la traccia dei tool che Oronzo ha chiamato. Controlla che non mostri dati personali.
+  - type: input
+    id: versione
+    attributes:
+      label: Versione
+      description: È nel piè della barra laterale dell'app.
+      placeholder: v0.6.2
+  - type: input
+    id: ambiente
+    attributes:
+      label: Browser e dispositivo
+      placeholder: Firefox su Android, Safari su iPhone, Chrome su Windows…

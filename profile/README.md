@@ -56,4 +56,23 @@ Longobarda con il suo improbabile 5-5-5.
 
 L'assistente è riservato alla lega e si entra su invito. I dati della lega
 restano dentro l'assistente e non vengono pubblicati: per sviluppare e mostrare
-c'è un dataset demo con valori inventati.
+c'è un [dataset demo](https://github.com/5-5-5-Fantacalcio/555-demo-data) con
+valori inventati.
+
+## Le repository
+
+| | |
+|---|---|
+| [**feedback**](https://github.com/5-5-5-Fantacalcio/feedback) | Bug, proposte e [Discussions](https://github.com/5-5-5-Fantacalcio/feedback/discussions): il posto dove parlare di 5-5-5. |
+| [**roadmap**](https://github.com/5-5-5-Fantacalcio/roadmap) | Cosa è appena uscito, cosa arriva e cosa è in programma. |
+| [**555-design**](https://github.com/5-5-5-Fantacalcio/555-design) | L'identità visiva: i token CSS di colori, bordi e ombre adesive. |
+| [**555-demo-data**](https://github.com/5-5-5-Fantacalcio/555-demo-data) | Un campionato di fantasia simulato: 31 tabelle con la struttura dei dati veri. |
+
+Il codice dell'assistente è privato.
+
+## Partecipa
+
+Hai trovato un bug o hai un'idea? [Apri una issue](https://github.com/5-5-5-Fantacalcio/feedback/issues/new/choose)
+o scrivi nelle [Discussions](https://github.com/5-5-5-Fantacalcio/feedback/discussions).
+Prima leggi il [codice di condotta](https://github.com/5-5-5-Fantacalcio/.github/blob/main/CODE_OF_CONDUCT.md)
+e, per i problemi di sicurezza, la [politica di sicurezza](https://github.com/5-5-5-Fantacalcio/.github/blob/main/SECURITY.md).

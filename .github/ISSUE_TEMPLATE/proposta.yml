@@ -1,0 +1,42 @@
+name: Proposta
+description: Un'idea per una funzione nuova o per migliorarne una.
+title: "[Proposta] "
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Se l'idea è ancora da definire, parlane prima nelle [Discussions](https://github.com/5-5-5-Fantacalcio/feedback/discussions). Cosa è già in programma è nella [roadmap](https://github.com/5-5-5-Fantacalcio/roadmap).
+  - type: dropdown
+    id: dove
+    attributes:
+      label: Dove
+      options:
+        - Chat di 5-5-5
+        - Area amministratore
+        - App installata sul telefono
+        - Sito 555.futbol
+        - 555-design
+        - 555-demo-data
+        - Altro
+    validations:
+      required: true
+  - type: textarea
+    id: problema
+    attributes:
+      label: Il problema
+      description: Cosa manca o cosa ti dà fastidio oggi.
+    validations:
+      required: true
+  - type: textarea
+    id: soluzione
+    attributes:
+      label: La soluzione che proponi
+      description: Cosa vorresti che succedesse. Se è una domanda a Oronzo, scrivi la domanda e la risposta che ti aspetti.
+    validations:
+      required: true
+  - type: textarea
+    id: alternative
+    attributes:
+      label: Alternative
+      description: Altri modi di risolvere lo stesso problema, se ci hai pensato.
