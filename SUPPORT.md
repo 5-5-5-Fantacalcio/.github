@@ -7,5 +7,7 @@
 - **Cosa arriva nelle prossime versioni**: la
   [roadmap](https://github.com/5-5-5-Fantacalcio/roadmap).
 - **Come si entra nella lega**: [555.futbol](https://555.futbol).
+- **Per tutto il resto**, in privato:
+  [555fantacalcio@protonmail.com](mailto:555fantacalcio@protonmail.com).
 
 Dentro l'app c'è anche la guida, nella barra laterale.

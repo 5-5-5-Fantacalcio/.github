@@ -57,7 +57,8 @@ qualcuno rappresenta il progetto.
 ## Applicazione
 
 I comportamenti abusivi, molesti o comunque inaccettabili si segnalano in
-privato ai manutentori dell'organizzazione. Ogni segnalazione viene
+privato ai manutentori scrivendo a
+[555fantacalcio@protonmail.com](mailto:555fantacalcio@protonmail.com). Ogni segnalazione viene
 esaminata e riceve una risposta adeguata alle circostanze, nel rispetto
 della riservatezza di chi segnala.
 
