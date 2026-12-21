@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <b>Il mister che non sa niente, ma sa a chi chiedere.</b><br>
+  <b>Il mister che sa a chi chiedere.</b><br>
   L'assistente AI in chat per la lega di fantacalcio.
 </p>
 
@@ -47,8 +47,12 @@ istruzioni e i suoi tool, e mette insieme le risposte.
 
 ## Il nome
 
-Viene da «L'allenatore nel pallone» (1984), dove Oronzo Canà allena la
-Longobarda con il suo improbabile 5-5-5.
+Il prodotto si chiama 5-5-5 e l'assistente Oronzo: tutti e due vengono da
+«L'allenatore nel pallone», dove Oronzo Canà allena la Longobarda con il suo
+improbabile 5-5-5. Il film l'ho guardato tante volte e il nome del modulo suona
+come quello di un'app di calcio. Oronzo ha uno staff e, come tutti i grandi
+mister, gira ogni domanda agli specialisti e mette insieme le risposte per
+ottenere il risultato migliore.
 
 > «C'è 4-5-1 o 4-4-2, io invece uso una cosa diversa: il 5-5-5.»
 
